@@ -135,6 +135,7 @@ For version comparison, see [Comparing Guide Versions](../guide/index.md#compari
 ??? tip "Useful resources"
     - [KYC? Not me](https://kycnot.me/)
     - [Library Genesis](https://en.wikipedia.org/wiki/Library_Genesis)
+    - [Qubes vs Tails vs Whonix by threat model](https://secure-os.org/articles/qubes-vs-tails-vs-whonix/)
     - [Real World Onion Sites](https://github.com/alecmuffett/real-world-onion-sites)
     - [Sci-Hub](https://en.wikipedia.org/wiki/Sci-Hub)
     - [Terms of Service, Didn't Read](https://tosdr.org)
